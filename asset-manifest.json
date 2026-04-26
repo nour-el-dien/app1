@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/nour-el-dien/app1/static/css/main.caeb220c.css",
+    "main.js": "/nour-el-dien/app1/static/js/main.b4964b10.js",
+    "static/js/453.fd0be407.chunk.js": "/nour-el-dien/app1/static/js/453.fd0be407.chunk.js",
+    "static/media/fa-solid-900.woff2": "/nour-el-dien/app1/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
+    "static/media/fa-brands-400.woff2": "/nour-el-dien/app1/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
+    "static/media/fa-regular-400.woff2": "/nour-el-dien/app1/static/media/fa-regular-400.6f05ca9ab7b5345dbc07.woff2",
+    "static/media/fa-v4compatibility.woff2": "/nour-el-dien/app1/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
+    "index.html": "/nour-el-dien/app1/index.html",
+    "main.caeb220c.css.map": "/nour-el-dien/app1/static/css/main.caeb220c.css.map",
+    "main.b4964b10.js.map": "/nour-el-dien/app1/static/js/main.b4964b10.js.map",
+    "453.fd0be407.chunk.js.map": "/nour-el-dien/app1/static/js/453.fd0be407.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.caeb220c.css",
+    "static/js/main.b4964b10.js"
+  ]
+}
